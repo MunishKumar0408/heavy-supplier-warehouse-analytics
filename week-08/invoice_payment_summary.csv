@@ -1,0 +1,4 @@
+payment_status,invoice_count,total_amount
+Paid,12536,20300651760.2
+Partially Paid,3660,5969109945.8
+Unpaid,1837,2984231456.4
