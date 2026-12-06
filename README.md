@@ -15,10 +15,16 @@ The interactive 3-page report (**`Warehouse_Analytics_Dashboard.pbix`**) and hig
 
 1. **Page 1 — `Executive & Inventory`:**  
    Tracks top-level KPIs (**₹2,296 Cr** Total Revenue, **₹28,046 Cr** Excess Stock Value, **18K** Total Orders), SKU-level ABC revenue Pareto breakdown, and warehouse overstock status across all 180 SKU-branch combinations.
+   <img width="811" height="292" alt="image" src="https://github.com/user-attachments/assets/fe0f08c3-6271-4665-ad5d-30d29c8b7ffc" />
+
 2. **Page 2 — `Branch & Supplier`:**  
    Benchmarks regional sales revenue across all 6 hubs, monitors Supplier On-Time Delivery (OTD) rates (`SUP0001`–`SUP0008`), and compares branch-level operating cost ratios.
+   <img width="811" height="402" alt="image" src="https://github.com/user-attachments/assets/aa49d1fa-ca16-4f1e-8874-db826ae037e7" />
+
 3. **Page 3 — `RFM & Forecast`:**  
    Visualizes 500-customer behavioral segmentation (*Champions, Loyal, Potential/Mid, At-Risk*) alongside historical monthly revenue (2019–2024) and a 6-month projected demand forecast (Jan–Jun 2025).
+   <img width="812" height="310" alt="image" src="https://github.com/user-attachments/assets/bb75849e-435f-4fe5-9dc8-bc464107a5b7" />
+
 
 ---
 
